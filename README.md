@@ -1,9 +1,3 @@
-<p align="center">
-  <a href="https://sorebot.xyz/invite">
-    <img src="https://raw.githubusercontent.com/sorebot/sorebot-docs/main/public/assets/sorebot-dash.png" alt="SoreBot Dashboard">
-  </a>
-</p>
-
 # SoreBot Discord Music Bot
 
 #### High-quality music, powerful filters, and a real-time web dashboard.
@@ -24,7 +18,7 @@ SoreBot is a professional Discord music bot built for stability, speed, and ease
 
 For detailed guides, command references, and troubleshooting, visit our official documentation site:
 
-[**docs.sorebot.party**](https://docs.sorebot.party)
+[**docs.sorebot.xyz**](https://docs.sorebot.xyz)
 
 ## Run the documentation locally
 
