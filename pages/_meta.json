@@ -1,0 +1,31 @@
+{
+  "index": "Introduction",
+  "quickstart": "Getting Started",
+  "commands": "Command Reference",
+  "dashboard": "Dashboard Guide",
+  "support": "Support",
+  "website": {
+    "title": "Website ↗",
+    "type": "page",
+    "href": "https://sorebot.xyz",
+    "newWindow": true
+  },
+  "invite": {
+    "title": "Invite Bot ↗",
+    "type": "page",
+    "href": "https://sorebot.xyz/invite",
+    "newWindow": true
+  },
+  "serversupport": {
+    "title": "Support Server ↗",
+    "type": "page",
+    "href": "https://sorebot.xyz/support",
+    "newWindow": true
+  },
+  "how-to-support": {
+    "title": "How to Support ↗",
+    "type": "page",
+    "href": "https://sorebot.xyz/how-to-support",
+    "newWindow": true
+  }
+}
